@@ -8,11 +8,11 @@ Welcome to the Bayes wiki!
 
 **统计结果图**
 
-![搭配概率](https://github.com/axuanwu/Bayes/blob/master/%E6%A6%82%E7%8E%87.png)
+![搭配概率](https://github.com/axuanwu/Bayes/somedata/blob/master/%E6%A6%82%E7%8E%87.png)
 
 上图中红线表示关于购买次序差的统计，[10,0.0005]表示购买商A后接下来买的第10个商品与A商品的搭配概率为0.0005，而蓝线表示关于购买时间差的统计，[10,0.0005]表示购买商品A后第10天的其他产品出现在A的搭配列表的概率。
 
-![次数分布](https://github.com/axuanwu/Bayes/blob/master/%E5%88%86%E5%B8%83.png)
+![次数分布](https://github.com/axuanwu/Bayes/somedata/blob/master/%E5%88%86%E5%B8%83.png)
 
 上图中红线表示关于购买次序差的统计，[10,5000]表示有5000个样本为购买商A后接下来购买的第10个商品，而蓝线表示关于购买时间差的统计，[10,5000]表示购买商品A后第10天的其他产品样本数为5000个。（注：同一用户的商品购买为前提条件，文中未特别指出）。
 
@@ -22,4 +22,4 @@ Welcome to the Bayes wiki!
 2. 结合次数分布图，可以发现使用购买天数间隔作为划分依据更为合适。
 3. 概率分布图中的概率值可以为后续权重提供重要参考。
 
-相关数据：[搭配的时间关联数据](https://github.com/axuanwu/Bayes/blob/master/%E6%97%B6%E9%97%B4%E5%85%B3%E8%81%94.txt)  [搭配的次序关联数据](https://github.com/axuanwu/Bayes/blob/master/%E6%AC%A1%E5%BA%8F%E5%85%B3%E8%81%94.txt)
+相关数据：[搭配的时间关联数据](https://github.com/axuanwu/Bayes/somedata/blob/master/%E6%97%B6%E9%97%B4%E5%85%B3%E8%81%94.txt)  [搭配的次序关联数据](https://github.com/axuanwu/Bayes/somedata/blob/master/%E6%AC%A1%E5%BA%8F%E5%85%B3%E8%81%94.txt)
