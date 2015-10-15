@@ -19,7 +19,7 @@ Welcome to the Bayes wiki!
 **可知**：
 
 1. 从概率的分布上来说购买越靠近（包括时间和购买次序）的商品关联性越大。
-2. 结合次数分布图，可以发现使用购买天数间隔作为划分依据更为合适。
+2. 结合次数分布图，可以发现使用购买次序作为关联特征具有更大的区分度（可以计算两种特征的信息增益进行比较）。
 3. 概率分布图中的概率值可以为后续权重提供重要参考。
 
 相关数据：[搭配的时间关联数据](https://github.com/axuanwu/Bayes/blob/master/somedata/%E6%97%B6%E9%97%B4%E5%85%B3%E8%81%94.txt)  [搭配的次序关联数据](https://github.com/axuanwu/Bayes/blob/master/somedata/%E6%AC%A1%E5%BA%8F%E5%85%B3%E8%81%94.txt)
