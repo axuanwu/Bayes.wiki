@@ -6,3 +6,4 @@ Welcome to the Bayes wiki!
 ####[商品搭配中的文本分析思路](https://github.com/axuanwu/Bayes/wiki/%E9%9D%99%E5%A4%9C%E6%80%9D%EF%BC%9A%E5%85%B3%E4%BA%8E%E6%96%87%E6%9C%AC%E7%9A%84%E5%85%B3%E8%81%94%E5%88%86%E6%9E%90%E6%80%9D%E8%80%83)
 ####[提交记录说明](https://github.com/axuanwu/Bayes/wiki/%E6%8F%90%E4%BA%A4%E8%AE%B0%E5%BD%95)
 ####[文本分析的基础统计](https://github.com/axuanwu/Bayes/wiki/%E6%96%87%E6%9C%AC%E5%88%86%E6%9E%90%E7%9A%84%E5%9F%BA%E7%A1%80%E7%BB%9F%E8%AE%A1)
+####[特征统计](https://github.com/axuanwu/Bayes/wiki/%E5%95%86%E5%93%81%E7%B1%BB%E5%88%AB%E7%9A%84%E7%89%B9%E5%BE%81%E7%BB%9F%E8%AE%A1%E2%80%94%E2%80%94%E7%B1%BB%E5%88%AB%E8%BF%87%E6%BB%A4)
