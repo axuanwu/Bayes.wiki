@@ -1,5 +1,8 @@
 Welcome to the Bayes wiki!
 
+本源码目前不能直接运行：因为数据下载下来后，我事先使用了 sqlsever 作初步处理（诸如排序 合并 join 等操作）作为此码的输入。故此希望大家不要盲目使用。初赛结束后会上传我的数据集，
+
+
 ####[第二阶段：优化计划](https://github.com/axuanwu/Bayes/wiki/%E7%AC%AC%E4%BA%8C%E9%98%B6%E6%AE%B5%E8%AE%A1%E5%88%92%EF%BC%9A-%E4%BC%98%E5%8C%96%E6%96%B9%E6%A1%88)
 ####[第三阶段：加入文本的关联分析](https://github.com/axuanwu/Bayes/wiki/%E7%AC%AC%E4%B8%89%E9%98%B6%E6%AE%B5%E8%AE%A1%E5%88%92%EF%BC%9A%E5%8A%A0%E5%85%A5%E6%A0%87%E9%A2%98%E6%96%87%E6%9C%AC%E5%88%86%E8%AF%8D%E7%9A%84%E8%80%83%E8%99%91)
 ####[基于购买历史的商品推荐算法简介](https://github.com/axuanwu/Bayes/wiki/%E5%9F%BA%E4%BA%8E%E8%B4%AD%E4%B9%B0%E5%8E%86%E5%8F%B2%E7%9A%84%E5%95%86%E5%93%81%E6%90%AD%E9%85%8D%E7%AE%97%E6%B3%95%E7%AE%80%E4%BB%8B)
